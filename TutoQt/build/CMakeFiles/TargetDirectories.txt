@@ -1,0 +1,9 @@
+/Users/ameliezarka/Desktop/depinfo/ccpp/Introduction-C-C-/TutoQt/build/CMakeFiles/TutoQt.dir
+/Users/ameliezarka/Desktop/depinfo/ccpp/Introduction-C-C-/TutoQt/build/CMakeFiles/edit_cache.dir
+/Users/ameliezarka/Desktop/depinfo/ccpp/Introduction-C-C-/TutoQt/build/CMakeFiles/rebuild_cache.dir
+/Users/ameliezarka/Desktop/depinfo/ccpp/Introduction-C-C-/TutoQt/build/CMakeFiles/list_install_components.dir
+/Users/ameliezarka/Desktop/depinfo/ccpp/Introduction-C-C-/TutoQt/build/CMakeFiles/install.dir
+/Users/ameliezarka/Desktop/depinfo/ccpp/Introduction-C-C-/TutoQt/build/CMakeFiles/install/local.dir
+/Users/ameliezarka/Desktop/depinfo/ccpp/Introduction-C-C-/TutoQt/build/CMakeFiles/install/strip.dir
+/Users/ameliezarka/Desktop/depinfo/ccpp/Introduction-C-C-/TutoQt/build/CMakeFiles/TutoQt_autogen_timestamp_deps.dir
+/Users/ameliezarka/Desktop/depinfo/ccpp/Introduction-C-C-/TutoQt/build/CMakeFiles/TutoQt_autogen.dir
